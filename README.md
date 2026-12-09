@@ -4,7 +4,7 @@
 
 - **Live app:** https://tlschs10038.github.io/binlint/ (works offline after the first scan; installable as a PWA)
 - **Demo video (2:05):** https://youtu.be/4idvEWJIHoQ
-- **Code:** https://github.com/tlschs10038/tlschs10038.github.io/tree/main/binlint
+- **Code:** https://github.com/tlschs10038/binlint
 - **Devpost entry:** https://devpost.com/software/binlint
 - **Track:** Arbiter Hacks V1 — Theme Track, Rethinking Waste
 

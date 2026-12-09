@@ -23,7 +23,7 @@ Theme Track: Rethinking Waste
 
 ## Links
 
-- **Repository:** https://github.com/tlschs10038/tlschs10038.github.io/tree/main/binlint
+- **Repository:** https://github.com/tlschs10038/binlint
 - **Live demo:** https://tlschs10038.github.io/binlint/
 - **Demo video (2:05, unlisted):** https://youtu.be/4idvEWJIHoQ
 - **Try it on a phone:** open the live demo, pick your city, then "Take a photo" (first scan downloads a 63 MB model once).
