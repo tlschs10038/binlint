@@ -35,6 +35,8 @@ await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2, isMobile
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 let index = 0;
 async function frame(name) {
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await new Promise((r) => setTimeout(r, 150));
   index += 1;
   const file = path.join(outDir, `${String(index).padStart(2, '0')}-${name}.png`);
   await page.screenshot({ path: file });

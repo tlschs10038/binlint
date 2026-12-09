@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title, Liberation Serif, 52, &H0017191A, &H000000FF, &H00FFFFFF, &H00000000, 0, 0, 0, 0, 100, 100, 0, 0, 1, 0, 0, 7, 0, 0, 0, 1
+Style: TitleBig, Liberation Serif, 96, &H0017191A, &H000000FF, &H00FFFFFF, &H00000000, 0, 0, 0, 0, 100, 100, 0, 0, 1, 0, 0, 7, 0, 0, 0, 1
+Style: SubBig, Liberation Sans, 34, &H004A4B45, &H000000FF, &H00FFFFFF, &H00000000, 0, 0, 0, 0, 100, 100, 0, 0, 1, 0, 0, 7, 0, 0, 0, 1
+Style: Kicker, Liberation Sans, 19, &H006F6E66, &H000000FF, &H00FFFFFF, &H00000000, 0, 0, 0, 0, 100, 100, 2.5, 0, 1, 0, 0, 7, 0, 0, 0, 1
+Style: Body, Liberation Sans, 27, &H004A4B45, &H000000FF, &H00FFFFFF, &H00000000, 0, 0, 0, 0, 100, 100, 0, 0, 1, 0, 0, 7, 0, 0, 0, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:08.00,TitleBig,,0,0,0,,{\pos(100,250)}Binlint
+Dialogue: 0,0:00:00.30,0:00:08.00,SubBig,,0,0,0,,{\pos(100,360)}A linter for the bin
+Dialogue: 0,0:00:00.30,0:00:08.00,Kicker,,0,0,0,,{\pos(100,420)}Arbiter Hacks V1 — Theme Track, Rethinking Waste
+Dialogue: 0,0:00:08.30,0:00:17.90,Kicker,,0,0,0,,{\pos(92,236)}THE PROBLEM
+Dialogue: 0,0:00:08.30,0:00:17.90,Title,,0,0,0,,{\pos(92,272)}Every item is a question
+Dialogue: 0,0:00:08.30,0:00:17.90,Body,,0,0,0,,{\pos(92,356)}The right answer depends on the city,\Nthe material — and how clean it is.
+Dialogue: 0,0:00:18.30,0:00:25.90,Kicker,,0,0,0,,{\pos(92,236)}FIND IT
+Dialogue: 0,0:00:18.30,0:00:25.90,Title,,0,0,0,,{\pos(92,272)}One search, one photo
+Dialogue: 0,0:00:18.30,0:00:25.90,Body,,0,0,0,,{\pos(92,356)}Type the item, or photograph it.\NNo account. No upload.
+Dialogue: 0,0:00:26.30,0:00:37.90,Kicker,,0,0,0,,{\pos(92,236)}SEOUL
+Dialogue: 0,0:00:26.30,0:00:37.90,Title,,0,0,0,,{\pos(92,272)}A greasy pizza box
+Dialogue: 0,0:00:26.30,0:00:37.90,Body,,0,0,0,,{\pos(92,356)}Not recycling: the pay-as-you-throw bag.\NBinlint says why, and the mistake it prevents.
+Dialogue: 0,0:00:38.30,0:00:49.90,Kicker,,0,0,0,,{\pos(92,236)}SAN FRANCISCO
+Dialogue: 0,0:00:38.30,0:00:49.90,Title,,0,0,0,,{\pos(92,272)}The same box is compost
+Dialogue: 0,0:00:38.30,0:00:49.90,Body,,0,0,0,,{\pos(92,356)}Rules are local. Binlint applies the one\Nthat governs the bin in front of you.
+Dialogue: 0,0:00:50.30,0:01:00.90,Kicker,,0,0,0,,{\pos(92,236)}ADAPTIVE
+Dialogue: 0,0:00:50.30,0:01:00.90,Title,,0,0,0,,{\pos(92,272)}One question, when it matters
+Dialogue: 0,0:00:50.30,0:01:00.90,Body,,0,0,0,,{\pos(92,356)}Clean or greasy changes the bin.\NNothing else is asked.
+Dialogue: 0,0:01:01.30,0:01:09.90,Kicker,,0,0,0,,{\pos(92,236)}ADAPTIVE
+Dialogue: 0,0:01:01.30,0:01:09.90,Title,,0,0,0,,{\pos(92,272)}And the answer moves
+Dialogue: 0,0:01:01.30,0:01:09.90,Body,,0,0,0,,{\pos(92,356)}The question was chosen because it\Nmaximises the change in the verdict.
+Dialogue: 0,0:01:10.30,0:01:18.90,Kicker,,0,0,0,,{\pos(92,236)}ON DEVICE
+Dialogue: 0,0:01:10.30,0:01:18.90,Title,,0,0,0,,{\pos(92,272)}Recognition in the browser
+Dialogue: 0,0:01:10.30,0:01:18.90,Body,,0,0,0,,{\pos(92,356)}CLIP runs in this tab.\NThe photo never leaves the device.
+Dialogue: 0,0:01:19.30,0:01:31.90,Kicker,,0,0,0,,{\pos(92,236)}ON DEVICE
+Dialogue: 0,0:01:19.30,0:01:31.90,Title,,0,0,0,,{\pos(92,272)}No server. No account.
+Dialogue: 0,0:01:19.30,0:01:31.90,Body,,0,0,0,,{\pos(92,356)}63 MB model, cached after the first scan.\NThen about half a second per item.
+Dialogue: 0,0:01:32.30,0:01:42.90,Kicker,,0,0,0,,{\pos(92,236)}MEASURED
+Dialogue: 0,0:01:32.30,0:01:42.90,Title,,0,0,0,,{\pos(92,272)}Contamination, counted
+Dialogue: 0,0:01:32.30,0:01:42.90,Body,,0,0,0,,{\pos(92,356)}Diverted mass, contamination caught,\Nrecoveries — every check, on the device.
+Dialogue: 0,0:01:43.30,0:01:53.90,Kicker,,0,0,0,,{\pos(92,236)}THE RULES
+Dialogue: 0,0:01:43.30,0:01:53.90,Title,,0,0,0,,{\pos(92,272)}Cited data, not advice
+Dialogue: 0,0:01:43.30,0:01:53.90,Body,,0,0,0,,{\pos(92,356)}92 rules, five cities, every one traceable.\NA linter runs on the rules themselves.
+Dialogue: 0,0:01:54.30,0:02:04.00,TitleBig,,0,0,0,,{\pos(100,230)}Binlint
+Dialogue: 0,0:01:54.30,0:02:04.00,SubBig,,0,0,0,,{\pos(100,340)}tlschs10038.github.io/binlint\Ngithub.com/tlschs10038/tlschs10038.github.io
+Dialogue: 0,0:01:54.30,0:02:04.00,Kicker,,0,0,0,,{\pos(100,440)}MIT. Rules cited to their source, with the date retrieved.
